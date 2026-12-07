@@ -38,9 +38,11 @@
   "IsolatedNamespace": "study.ApprovalSolution.Isolated",
   "IsVisible": false,
   "OrderedSpecialFolders": [],
+  "OverrideSuffix": "study",
   "PublicStructures": [],
   "ResourceInterfaceAssemblyName": "Sungero.Domain.Interfaces",
   "ResourceInterfaceNamespace": "study.ApprovalSolution",
+  "ResourcesKeys": [],
   "ServerAssemblyName": "study.ApprovalSolution.Server",
   "ServerNamespace": "study.ApprovalSolution.Server",
   "SharedAssemblyName": "study.ApprovalSolution.Shared",
@@ -51,7 +53,7 @@
   "Versions": [
     {
       "Type": "SolutionMetadata",
-      "Number": 12
+      "Number": 13
     },
     {
       "Type": "ModuleMetadata",

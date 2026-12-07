@@ -267,6 +267,114 @@
     }
   ],
   "FormViewUuid": "88bff173-417b-4b56-8110-ec80d0476878",
+  "Functions": [
+    {
+      "Name": "NextStep",
+      "ClassFullName": "study.ApprovalSolution.Server.OfficialDocumentFunctions",
+      "IsClrPublic": true,
+      "IsVirtual": true,
+      "ReturnType": "void",
+      "ReturnTypeFullName": "System.Void"
+    },
+    {
+      "Name": "SetApproved",
+      "ClassFullName": "study.ApprovalSolution.Server.OfficialDocumentFunctions",
+      "IsClrPublic": true,
+      "IsVirtual": true,
+      "ReturnType": "void",
+      "ReturnTypeFullName": "System.Void"
+    },
+    {
+      "Name": "SetApprovedManager",
+      "ClassFullName": "study.ApprovalSolution.Server.OfficialDocumentFunctions",
+      "IsClrPublic": true,
+      "IsVirtual": true,
+      "ReturnType": "void",
+      "ReturnTypeFullName": "System.Void"
+    },
+    {
+      "Name": "SetComment",
+      "ClassFullName": "study.ApprovalSolution.Shared.OfficialDocumentFunctions",
+      "IsClrPublic": true,
+      "IsVirtual": true,
+      "Parameters": [
+        {
+          "Name": "comment",
+          "ParameterType": "global::System.String",
+          "ParameterTypeFullName": "System.String"
+        },
+        {
+          "Name": "result",
+          "ParameterType": "global::System.String",
+          "ParameterTypeFullName": "System.String"
+        }
+      ],
+      "Placement": "Shared",
+      "ReturnType": "void",
+      "ReturnTypeFullName": "System.Void"
+    },
+    {
+      "Name": "SetOnApproval",
+      "ClassFullName": "study.ApprovalSolution.Server.OfficialDocumentFunctions",
+      "IsClrPublic": true,
+      "IsVirtual": true,
+      "ReturnType": "void",
+      "ReturnTypeFullName": "System.Void"
+    },
+    {
+      "Name": "SetResult",
+      "ClassFullName": "study.ApprovalSolution.Shared.OfficialDocumentFunctions",
+      "IsClrPublic": true,
+      "IsVirtual": true,
+      "Parameters": [
+        {
+          "Name": "result",
+          "ParameterType": "global::System.String",
+          "ParameterTypeFullName": "System.String"
+        }
+      ],
+      "Placement": "Shared",
+      "ReturnType": "void",
+      "ReturnTypeFullName": "System.Void"
+    },
+    {
+      "Name": "SetRework",
+      "ClassFullName": "study.ApprovalSolution.Server.OfficialDocumentFunctions",
+      "IsClrPublic": true,
+      "IsVirtual": true,
+      "ReturnType": "void",
+      "ReturnTypeFullName": "System.Void"
+    },
+    {
+      "Name": "SetSign",
+      "ClassFullName": "study.ApprovalSolution.Server.OfficialDocumentFunctions",
+      "IsClrPublic": true,
+      "IsVirtual": true,
+      "ReturnType": "void",
+      "ReturnTypeFullName": "System.Void"
+    },
+    {
+      "Name": "ShowCommentDialog",
+      "ClassFullName": "study.ApprovalSolution.Client.OfficialDocumentFunctions",
+      "IsClrPublic": true,
+      "IsStatic": true,
+      "Parameters": [
+        {
+          "Name": "required",
+          "ParameterType": "global::System.Boolean",
+          "ParameterTypeFullName": "System.Boolean"
+        },
+        {
+          "Name": "autotext",
+          "ParameterType": "global::System.String",
+          "ParameterTypeFullName": "System.String"
+        }
+      ],
+      "Placement": "Client",
+      "ReturnType": "global::System.String",
+      "ReturnTypeFullName": "System.String"
+    }
+  ],
   "HandledEvents": [
     "BeforeSaveServer"
   ],
